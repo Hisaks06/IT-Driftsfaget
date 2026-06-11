@@ -1,0 +1,17 @@
+GroupName,GroupScope,GroupCategory,Description
+Backup-Admin,Global,Security,Administrators responsible for backup operations
+FileShare-Admin,Global,Security,Administrators responsible for file share management
+VPN,Global,Security,Administrators responsible for vpn connection
+Admin,Global,Security,General administrative users
+External,Global,Security,Guest users with restricted access
+Employee,Global,Security,Standard employee users
+Students,Global,Security,Standard Student users
+Grade1,Global,Security,Standard Grade1 users
+Grade2,Global,Security,Standard Grade2 users
+Grade3,Global,Security,Standard Grade3 users
+Grade4,Global,Security,Standard Grade4 users
+Grade5,Global,Security,Standard Grade5 users
+Grade6,Global,Security,Standard Grade6 users
+Grade7,Global,Security,Standard Grade7 users
+Principal,Global,Security,Standard Principal users
+Teacher,Global,Security,Standard Teacher users
